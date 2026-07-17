@@ -1,0 +1,5 @@
+print("Hello, world !")
+print("Jhuma is my name .")
+print("My age is 21.")
+print(23)
+print(65+87)
